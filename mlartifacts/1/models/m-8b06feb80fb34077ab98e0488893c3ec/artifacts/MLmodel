@@ -1,0 +1,31 @@
+artifact_path: file:C:/Users/Lenovo/Documents/emsi5/tp_mlops/mlartifacts/1/models/m-8b06feb80fb34077ab98e0488893c3ec/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.16.1
+model_id: m-8b06feb80fb34077ab98e0488893c3ec
+model_size_bytes: 13978419
+model_uuid: m-8b06feb80fb34077ab98e0488893c3ec
+prompts: null
+run_id: 0e1293be00e94897893fadea86e3704d
+signature:
+  inputs: '[{"type": "double", "name": "montant", "required": true}, {"type": "long",
+    "name": "anciennete", "required": true}, {"type": "long", "name": "freq_24h",
+    "required": true}, {"type": "long", "name": "nuit", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-09-25 11:50:12.885183'
