@@ -1,1 +1,38 @@
+# Environnements virtuels et dependances lourdes
 .venv/
+venv/
+node_modules/
+.expo/
+.dart_tool/
+build/
+dist/
+
+# Caches Python et tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MLflow (artefacts lourds et base locale)
+mlartifacts/
+mlruns/
+mlflow.db
+
+# Modeles binaires et exports volumineux (geres par DVC si besoin)
+*.pkl
+*.pkcls
+*.skops
+models/knime-automl/
+
+# Archives Docker et fichiers volumineux (> 100 Mo bloques par GitHub)
+*.tar
+*.tar.gz
+*.zip
+
+# Bases locales et secrets
+*.sqlite3
+.env
+tp10-api/certs/*.key
+
+# Donnees temporaires / tests
+data/gros.csv
+data/transactions_fuite.csv
