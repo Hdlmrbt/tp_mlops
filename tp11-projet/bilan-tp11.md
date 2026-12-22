@@ -36,5 +36,6 @@ Codes : 200 (succès), 401 (clé absente ou invalide), 422 (données refusées),
 
 ## Trace (étape 16)
 
-Référence application : ........ Référence Django : ........
-Lignes du journal : prediction id=b63202aa et prediction id=bb3edc03
+Référence application : 58ed3952 Référence Django : bb3edc03
+Lignes du journal : prediction id=58ed3952 et prediction id=bb3edc03
+
