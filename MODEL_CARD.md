@@ -15,6 +15,12 @@ Fausses alertes : A 1,08 % ; B 2,13 %. Variable proxy identifiee : anciennete.
 ## Alternatives interpretables mesurees
 Logistique + log(montant) : F1 0.8593. EBM : F1 0.8538.
 ## Limites connues
-A COMPLETER par le binome.
+- Modele limite a 4 variables (montant, anciennete, freq_24h, nuit).
+- Les clients honnetes du groupe B (groupe fictif) subissent deux fois plus de fausses alertes (proxy : anciennete).
+- Les explications LIME varient selon la graine : ne communiquer que les contributions stables.
+- Les contrefactuels ne sont pas toujours actionnables (ex. anciennete).
+- Une variable connue apres la decision provoque une fuite de donnees : controle par le flux Prefect.
+- Performances a surveiller : le comportement des fraudeurs peut changer avec le temps.
 ## Revue
-Auteurs : ... - revue prevue dans 6 mois.
+Auteurs : Houda Lamrabet - revue prevue dans 6 mois.
+
